@@ -1,0 +1,98 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.container {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    color: #c62828;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.input-section,
+.pair-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #8e0000;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #f1f1f1;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.remove-button {
+    background-color: #777;
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+#pairMessage {
+    margin-top: 12px;
+    color: #2e7d32;
+    font-size: 14px;
+}
+
+#drawButton {
+    margin-top: 30px;
+    width: 100%;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+.remove-button:hover {
+    background-color: #555;
+}

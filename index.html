@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Santa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Secret Santa</h1>
+        <p>Fidn your Christmas Friend</p>
+
+        <h2>Add Participants</h2>
+
+        <div class="input-section">
+            <input type="text" id="nameInput"
+                placeholder="Enter a friend's name">
+            <button id="addButton">Add</button>
+        </div>
+
+        <h2>Participants</h2>
+        <ul id="participantList"></ul>
+
+        <h2>Pair as Couple</h2>
+        <p>Select two participants who are spouses or partners.</p>
+
+        <div class="pair-section">
+
+            <select id="personOne">
+                <option value="">Select first person</option>
+            </select>
+
+            <select id="personTwo">
+                <option value="">Select their spouse</option>
+            </select>
+
+            <button id="pairButton">Pair as Couple</button>
+
+        </div>
+
+        <div id="pairMessage"></div>
+
+        <button id="drawButton">
+            Draw
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
